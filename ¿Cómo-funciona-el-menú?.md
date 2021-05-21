@@ -52,6 +52,18 @@ El código usado es:
            break;
 
 ```
+Para anotar en el registro el apodo y las rondas alcanzadas hemos utilizado la estructura:
+
+```ruby
+//Estructura ranking
+typedef struct {
+
+char APODO[50];
+int turno;
+
+}ranking;
+```
+
 -Opción C: 
 
 Mediante esta opción accederemos al registro de partidas del juego. Este registro esta alojado en un fichero llamado _registro_ dentro de la carpeta txt. Antes de comenzar una partida el programa nos pide un apodo que es el que aparecerá en el registro junto con el número de rondas que se hallan jugado.
