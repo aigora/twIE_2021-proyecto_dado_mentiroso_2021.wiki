@@ -102,6 +102,8 @@ void mesa(SDL_Surface *windowSurface, SDL_Rect locmesa,SDL_Window *ventana)
     SDL_UpdateWindowSurface(ventana);
 }
 ```
-En esta función primero definimos el puntero que almacenera la imagen con _SDL_Surface_ , después cargamos la imagen _MESA.bmp_ en el puntero, posteriormente definimos la posición x e y donde se colocara dicha imagen, definimos la anchura la cual sera la misma que la imagen _MESA_ al igual que ocurre con la altura de esta y por ultimo cargamos la imagen y le asignamos la posición establecida con _SDL_BlitSurface_ y para finalizar actualizamos la ventana con _SDL_UpdateWindowSurface_ y así hacemos visual la imagen cargada.
+En esta función primero definimos el puntero que almacenera la imagen con _SDL_Surface_ , después cargamos la imagen _MESA.bmp_ en el puntero, posteriormente definimos la posición x e y donde se colocara dicha imagen, definimos la anchura la cual será la misma que la imagen _MESA_ al igual que ocurre con la altura de esta y por ultimo cargamos la imagen, le asignamos la posición establecida con _SDL_BlitSurface_ y actualizamos la ventana con _SDL_UpdateWindowSurface_ y así hacemos visual la imagen cargada.
+>
+En algunas funciones también podemos encontrar herramientas como _SDL_Delay_ o _Sleep_, estas herramientas sirven para que el programa espere la cantidad de tiempo establecida antes de ejecutar la función siguiente, con esto conseguimos darle un poco mas de movimiento a la hora de mostrar los dados.
 
 
