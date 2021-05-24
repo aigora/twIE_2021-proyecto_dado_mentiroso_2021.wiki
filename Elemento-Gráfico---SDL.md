@@ -110,9 +110,13 @@ En algunas funciones también podemos encontrar herramientas como _SDL_Delay_ o 
     SDL_Delay(400);
     Sleep(3000);
 ```
-Por último cabe destacar unas últimas funciones las cuales se encargan de liberar punteros, estas se llaman _SDL_FreeSurface_, trabajan igual que los _free()_ simples de punteros, de hecho se utilizan de la misma forma.
+También cabe destacar unas últimas funciones las cuales se encargan de liberar punteros, estas se llaman _SDL_FreeSurface_, trabajan igual que los _free()_ simples de punteros, de hecho se utilizan de la misma forma.
 ```C
     SDL_FreeSurface(dadoapuesta);
 ```
 
-
+Por último para cerrar la ventana y liberar toda la memoria utilizada usamos las funciones _SDL_DestroyWindow_ y _SDL_Quit_. 
+```C
+    SDL_DestroyWindow(ventana);
+    SDL_Quit();
+```
