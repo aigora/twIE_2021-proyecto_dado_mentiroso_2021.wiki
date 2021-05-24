@@ -5,7 +5,7 @@
 * Una vez descargado e instalado Code::Blocks siguiendo los pasos que te muestra el propio programa pasaremos a la descarga de la librería SDL, para esto al igual que antes la descargaremos desde la pagina oficial:
 http://libsdl.org/download-2.0.php
 
-* Una vez en esta página debemos dirigirnos a la sección donde dice _Development Libraries_ y descargamos aquella que viene acompañado del termino MinGW.
+* Una vez en esta página debemos dirigirnos a la sección donde dice _Development Libraries_ y descargamos aquella que viene acompañado del término MinGW.
 
 ***
 
