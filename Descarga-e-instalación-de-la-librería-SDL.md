@@ -13,11 +13,10 @@ http://libsdl.org/download-2.0.php
 
 Una vez descargada procedemos a su instalación. Primero deberá copiar o mover el archivo descargado a la carpeta del proyecto ( Dentro de "0- CÓDIGO PROYECTO" ), después deberá introducirse en la carpeta "x86_64-w64-mingw32", entrar en "bin" y de ahi copiar el archivo "SDL2.dll" y pegarlo fuera de la carpeta de SDL, es decir dentro de "0- CÓDIGO PROYECTO" ( Asegúrese de que lo ha copiado y pegado no movido ni cortado ).
 
-Si usted esta creando un proyecto desde 0 deberá seguir el siguiente paso, en cambio si esta usando el proyecto que tenemos subido en nuestro Proyecto de GITHUB no le hará falta seguir este paso:
+Para la instalación correcta de deberá seguir estos pasos ( Es posible que en algunas pestañas se encuentre ya otras ubicaciones, no crearan problema a la hora de añadir las suyas pero si surge algún problema elimine estas ubicaciones ):
 
-* Al crear un proyecto totalmente nuevo deberás asignarle una serie de pautas para poder utilizar la librería SDL:
   1. Dentro de Code::Blocks en la barra que dice "Management" deberá hacer clic 
-     derecho en el proyecto creado y le da a "Properties".
+     derecho en el proyecto y le da a "Properties".
   2. Despés se dirige abajo de la ventana emergente que ha aparecido y le da a  "Project's build options..." y a "Search directories".
   3. Una vez aquí, en la pestaña de "Compiler" y añadimos la ubicación de nuestra carpeta "include" que se encuentra dentro de la carpeta SDL en "x86_64-w64-mingw32".
   4. A continuación vamos a la pestaña "Linker" y añadimos la ubicacion de nuestra cartpeta "lib" que se encuentra dentro de la carpeta SDL en "x86_64-w64-mingw32".
