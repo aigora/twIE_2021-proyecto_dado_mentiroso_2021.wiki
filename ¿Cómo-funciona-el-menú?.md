@@ -6,7 +6,7 @@ Cuando se inicia el programa se mostrará en la consola un mensaje de bienvenida
 
 Está opción muestra las reglas del dado mentiroso que se encuentran alojadas en el fichero _reglas_dado_mentiroso_ alojado en la carpeta txt.
 El código usado en esta función es el siguiente:
-```ruby
+```C
 case 'A':
        case 'a':
            archivo = fopen("txt/reglas_dado_mentiroso.txt","r");
@@ -27,7 +27,7 @@ case 'A':
 
 Mediante está opción se comienza el juego, una vez comenzado el juego se abrirá una nueva ventana que nos permitirá jugar usando el ratón y de una manera mucho más grafica.
 El código usado es:
-```ruby
+```C
 
  case 'B':
        case 'b':
@@ -54,7 +54,7 @@ El código usado es:
 ```
 Para anotar en el registro el apodo y las rondas alcanzadas hemos utilizado la estructura:
 
-```ruby
+```C
 //Estructura ranking
 typedef struct {
 
@@ -68,7 +68,7 @@ int turno;
 
 Mediante esta opción accederemos al registro de partidas del juego. Este registro esta alojado en un fichero llamado _registro_ dentro de la carpeta txt. Antes de comenzar una partida el programa nos pide un apodo que es el que aparecerá en el registro junto con el número de rondas que se hallan jugado.
 El código usado es:
-```ruby
+```C
 case 'c':
        case 'C':
         printf("\n********************| Este es el registro de partidas de los jugadores |********************\n\n");
