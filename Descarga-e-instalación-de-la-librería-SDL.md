@@ -13,7 +13,7 @@ http://libsdl.org/download-2.0.php
 
 Una vez descargada procedemos a su instalación. Primero deberá copiar o mover el archivo descargado a la carpeta del proyecto ( Dentro de "0- CÓDIGO PROYECTO" ), después deberá introducirse en la carpeta "x86_64-w64-mingw32", entrar en "bin" y de ahi copiar el archivo "SDL2.dll" y pegarlo fuera de la carpeta de SDL, es decir dentro de "0- CÓDIGO PROYECTO" ( Asegúrese de que lo ha copiado y pegado no movido ni cortado ).
 
-Para la instalación correcta de deberá seguir estos pasos ( Es posible que en algunas pestañas se encuentre ya otras ubicaciones, no crearan problema a la hora de añadir las suyas pero si surge algún problema elimine estas ubicaciones ):
+Para la instalación correcta de deberá seguir estos pasos ( Es posible que en algunas pestañas se encuentre ya otras ubicaciones, no crearán problema a la hora de añadir las suyas pero si surge algún problema elimine estas ubicaciones ):
 
   1. Dentro de Code::Blocks en la barra que dice "Management" deberá hacer clic 
      derecho en el proyecto y le da a "Properties".
