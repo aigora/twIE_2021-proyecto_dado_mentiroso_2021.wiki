@@ -1,6 +1,4 @@
 
-***
-
 # TEST SDL
 
 Antes de realizar la parte gráfica del proyecto se creo un código el cual serviría de prueba a todos los integrantes del equipo para comprobar la correcta instalación de la librería SDL. 
