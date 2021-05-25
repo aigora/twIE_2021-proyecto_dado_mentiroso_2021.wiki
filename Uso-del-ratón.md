@@ -44,4 +44,4 @@ while(on)
 ```
 Para empezar expliquemos que es esto de _SDL_PollEvent_, con ella conseguimos que el programa espere los eventos detectados, si este se trata de tipo _SDL_Quit_ la cola de eventos se cierra y deja de ejecutarse, en cambio si ocurre un evento de tipo _SDL_MOUSEBUTTONDOWN_ el programa localizará sobre que zona se hizo clic y tras detectar esto verá sobre que opción realizo el clic el jugador, la localización de este gracias a la utilización de las coordenadas de la ventana, esto se realiza con ayuda por ejemplo de _windowEvent.button_ la cual se encarga de "localizar" el clic.
 >
-Resumiendo todo, es como si escribieras directamente en la consola la opción que desee pero en vez tener que escribirla solo tiene que pulsar la opción deseada y el código ya lo "escribirá" por ti.
+Resumiendo todo, es como si escribieras directamente en la consola la opción que desee pero en vez de tener que escribirla solo tiene que pulsar la opción deseada y el código ya lo "escribirá" por ti.
