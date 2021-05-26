@@ -1,11 +1,12 @@
 
 ## Descarga
-* Claramente para poder jugar a este proyecto deberá tener instalado Code::Blocks antes. Para ello lo podrá descargar desde su página oficial: https://www.codeblocks.org/downloads/binaries/
+* Claramente para poder jugar a este proyecto deberá tener instalado Code::Blocks antes. Para ello lo podrá descargar desde su página oficial: [página oficial Code::Blocks](https://www.codeblocks.org/downloads/binaries/)
 
 * Una vez descargado e instalado Code::Blocks siguiendo los pasos que te muestra el propio programa pasaremos a la descarga de la librería SDL, para esto al igual que antes la descargaremos desde la pagina oficial:
-http://libsdl.org/download-2.0.php
+[página oficial librería SDL](http://libsdl.org/download-2.0.php)
 
 * Una vez en esta página debemos dirigirnos a la sección donde dice _Development Libraries_ y descargamos aquella que viene acompañado del término MinGW.
+
 
 ***
 
@@ -25,7 +26,7 @@ Para la instalación correcta se deberá seguir estos pasos ( Es posible que en 
 Y así es como se realiza la instalación de la librería SDL en nuestro proyecto.
 
 Adjuntamos un vídeo del cual nos hemos guiado para la instalación de esta librería:
-https://www.youtube.com/watch?v=Gj3iXwvKmUY&t=1s
+[vídeo de guía](https://www.youtube.com/watch?v=Gj3iXwvKmUY&t=1s)
 
 ***
 
