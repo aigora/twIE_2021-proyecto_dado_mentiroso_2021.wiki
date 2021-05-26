@@ -1,7 +1,7 @@
 
 # TEST SDL
 
-Antes de realizar la parte gráfica del proyecto se creo un código el cual serviría de prueba a todos los integrantes del equipo para comprobar la correcta instalación de la librería SDL. 
+Antes de realizar la parte gráfica del proyecto se creó un código el cual serviría de prueba a todos los integrantes del equipo para comprobar la correcta instalación de la librería SDL. 
 > 
 Tras finalizar el proyecto, este código se transformo para poder ponerlo en disposición de todo aquel que quiera jugar a nuestro juego y así comprobar que ha instalado correctamente la Librería SDL.
 > 
@@ -12,7 +12,7 @@ Si requiere mas información acerca de como instalar y usar este **TEST** diríj
 
 # Elemento Gráfico SDL
 
-Antes de pasar a explicar las funciones primero se debe hablar de las asignaciones a punteros previas para el funcionamiento y de la creación de la ventana gráfica utilizada.
+Antes de pasar a explicar las funciones primero se debe hablar de las asignaciones a punteros previas al funcionamiento y de la creación de la ventana gráfica utilizada.
 > 
 En la parte de asignaciones en **2.1-Codigo juego** encontramos una serie de elementos como:
 > 
@@ -81,7 +81,7 @@ void apostaria(SDL_Surface *windowSurface,int cantidad_apostada, int num_dado_ap
 int histodados(SDL_Surface *windowSurface,int cantidad_apostada,int num_dado_apostado,SDL_Rect lochistodado,SDL_Window *ventana);
 int histodadosia(SDL_Surface *windowSurface,int cantidad_apostada,int num_dado_apostado,SDL_Rect lochistodadoia,SDL_Window *ventana);
 ```
-Estas funciones por ejemplo son las funciones las cuales están definidas en **2.0-Libreria de fundiones**.
+Estas funciones por ejemplo son las funciones las cuales están definidas en **2.0-Libreria de funciones**.
 >
 Aquí hay funciones tanto para cargar y actualizar el fondo, mostrar los dados de los jugadores y la ia, mostrar la imagen de derrota y victoria, etc...
 >
@@ -100,9 +100,9 @@ void mesa(SDL_Surface *windowSurface, SDL_Rect locmesa,SDL_Window *ventana)
     SDL_UpdateWindowSurface(ventana);
 }
 ```
-En esta función primero definimos el puntero que almacenera la imagen con _SDL_Surface_ , después cargamos la imagen _MESA.bmp_ en el puntero, posteriormente definimos la posición x e y donde se colocara dicha imagen, definimos la anchura la cual será la misma que la imagen _MESA_ al igual que ocurre con la altura de esta y por ultimo cargamos la imagen, le asignamos la posición establecida con _SDL_BlitSurface_ y actualizamos la ventana con _SDL_UpdateWindowSurface_ y así hacemos visual la imagen cargada.
+En esta función primero definimos el puntero que almacenera la imagen con _SDL_Surface_ , después cargamos la imagen _MESA.bmp_ en el puntero, posteriormente definimos la posición x e y donde se colocara dicha imagen, definimos la anchura la cual será la misma que la imagen _MESA_ al igual que ocurre con la altura de esta y por último cargamos la imagen, le asignamos la posición establecida con _SDL_BlitSurface_ y actualizamos la ventana con _SDL_UpdateWindowSurface_ y así hacemos visual los cambios realizados.
 >
-En algunas funciones también podemos encontrar herramientas como _SDL_Delay_ o _Sleep_, estas herramientas sirven para que el programa espere la cantidad de tiempo establecida antes de ejecutar la función siguiente, con esto conseguimos darle un poco mas de movimiento a la hora de mostrar los dados.
+En algunas funciones también podemos encontrar herramientas como _SDL_Delay_ o _Sleep_, estas herramientas sirven para que el programa espere la cantidad de tiempo establecida antes de ejecutar la función siguiente, con esto conseguimos darle un poco mas de dinamismo a la hora de mostrar los dados.
 ```C
 
     SDL_Delay(400);
