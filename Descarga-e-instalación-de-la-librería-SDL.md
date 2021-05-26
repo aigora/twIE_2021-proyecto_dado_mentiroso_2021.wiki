@@ -31,6 +31,6 @@ https://www.youtube.com/watch?v=Gj3iXwvKmUY&t=1s
 
 ## TEST SDL
 
-Junto a nuestro proyecto hay adjuntado un archivo denominado **TEST SDL** . Para poder utilizarlo es tan sencillo como abrir el archivo **PROYECTO TEST SDL**, una vez abierto lo compila y ejecuta, si le aparece una ventana blanca que al cabo de unos segundos se cierra eso significa que la instalación de la librería SDL ha sido un éxito, si no ocurre esto por favor diríjase al inicio de esta página y vuelva a realizar la instalación desde 0.
+Junto a nuestro proyecto hay adjuntado un archivo denominado **TEST SDL** . Para poder utilizarlo es tan sencillo como abrir el archivo **PROYECTO TEST SDL**, una vez abierto lo compile y ejecute, si le aparece una ventana blanca que al cabo de unos segundos se cierra eso significa que la instalación de la librería SDL ha sido un éxito, en cambio, si no ocurre esto por favor diríjase al inicio de esta página y vuelva a realizar la instalación desde 0.
 
 
