@@ -1,13 +1,12 @@
-# USO DEL RATÓN
+# Uso del ratón 
 Acompañando a la parte gráfica del proyecto también podemos encontrar el uso del ratón para por ejemplo seleccionar apuestas u otras opciones.
 >
 El funcionamiento de este es muy sencillo. Primero empecemos con las asignaciones de las variables que utilizaremos para ello.
 ```C
      _Bool on = 1;  //Para alternar entre activa o desactiva la cola de eventos de SDL
       int rx,ry;     //posiciones x e y del ratón
-      Uint32 inicio;
 ```
-Las asignaciones son pocas y bastantes simples, tenemos __Bool_ la cual nos ayudara a alternar el funcionamiento de la cola de eventos de _SDL_PollEvent(&WindowEvent)_.
+Las asignaciones son pocas y bastantes simples, tenemos __Bool_, la cual nos ayudara a alternar el funcionamiento de la cola de eventos de _SDL_PollEvent(&WindowEvent)_, y la definición de las coordenadas del ratón _rx_ y _ry_.
 ```C
 while(on)
         {
@@ -42,6 +41,6 @@ while(on)
         }
         on = 1;
 ```
-Para empezar expliquemos que es esto de _SDL_PollEvent_, con ella conseguimos que el programa espere los eventos detectados, si este se trata de tipo _SDL_Quit_ la cola de eventos se cierra y deja de ejecutarse, en cambio si ocurre un evento de tipo _SDL_MOUSEBUTTONDOWN_ el programa localizará sobre que zona se hizo clic y tras detectar esto verá sobre que opción realizo el clic el jugador, la localización de este gracias a la utilización de las coordenadas de la ventana, esto se realiza con ayuda por ejemplo de _windowEvent.button_ la cual se encarga de "localizar" el clic.
+Para empezar expliquemos que es esto de _SDL_PollEvent_, con ella conseguimos que el programa espere los eventos detectados, si este se trata de tipo _SDL_Quit_ la cola de eventos se cierra y deja de ejecutarse, en cambio si ocurre un evento de tipo _SDL_MOUSEBUTTONDOWN_ el programa localizará sobre que zona se hizo clic y tras detectar esto verá sobre que opción realizo el clic el jugador, la localización de este es gracias a la utilización de las coordenadas de la ventana, esto se realiza con ayuda por ejemplo de _windowEvent.button_ la cual se encarga de "localizar" el clic.
 >
 Resumiendo todo, es como si escribieras directamente en la consola la opción que desee pero en vez de tener que escribirla solo tiene que pulsar la opción deseada y el código ya lo "escribirá" por ti.
