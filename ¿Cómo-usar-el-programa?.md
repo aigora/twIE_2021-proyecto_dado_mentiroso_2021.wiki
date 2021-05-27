@@ -12,3 +12,5 @@ Ahora se nos muestran la apuesta del ordenador y tendremos que decidir si creerl
 La siguiente opción (C) nos mostrará el registro del juego, en este registro encontramos los apodos de los jugadores y cuantas rondas han jugado, para que nos lo muestre pulsaremos la letra 'c' y le damos a enter, se nos mostrará el contenido del fichero _registro_. Cuando queramos regresar al menú inicial simplemente escribiremos 'volver' y pulsamos enter.
 
 La última opción (D) es la que cierra el programa, cuando ya no queramos interactuar con el y nos encontremos en el menú pulsaremos la letra 'd' y le daremos a enter para que deje de ejecutarse el programa.
+
+Pinchando [aquí](https://youtu.be/WgUCcMHlSho) podrás ver un video grabado por nosotros de como abrir, compilar y usar el programa.
